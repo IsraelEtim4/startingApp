@@ -1,0 +1,27 @@
+<button type="button" name="button" (click)="getInfoFromServiceClass1()">
+  Employee1
+</button>
+<ul class="list-group">
+  <!-- we have interpulated {{info}} which will display the content of the info variable -->
+  <li class="list-group-item" *ngFor="let info of infoReceived1">{{info}}</li>
+</ul>
+<pre></pre>
+
+<button type="button" name="button" (click)="getInfoFromServiceClass2()">
+  Employee2
+</button> 
+
+<ul class="list-group">
+  <li class="list-group-item" *ngFor="let info of infoReceived2">{{info}}</li>
+</ul>
+<pre></pre>
+
+<button type="button" name="button" (click)="getInfoFromServiceClass3()">
+  Employee3
+</button>
+
+<ul class="list-group">
+  <li class="list-group-item" *ngFor="let info of infoReceived3">{{info}}</li>
+  <!-- interpulated {{info}} which displace the contents of thhe info variable -->
+</ul>
+<pre></pre>
